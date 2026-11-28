@@ -1,10 +1,10 @@
 _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/MemoryInputStream.cpp.o: \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/src/SFML/System/MemoryInputStream.cpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/src/SFML/System/MemoryInputStream.cpp \
  /usr/include/stdc-predef.h \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/MemoryInputStream.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Config.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Export.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/InputStream.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/MemoryInputStream.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Config.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Export.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/InputStream.hpp \
  /usr/include/c++/15/optional /usr/include/c++/15/bits/version.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \

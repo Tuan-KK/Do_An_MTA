@@ -1,15 +1,15 @@
 _deps/sfml-build/src/SFML/Window/CMakeFiles/sfml-window.dir/Keyboard.cpp.o: \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/src/SFML/Window/Keyboard.cpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/src/SFML/Window/Keyboard.cpp \
  /usr/include/stdc-predef.h \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/src/SFML/Window/InputImpl.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Config.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Window/Keyboard.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Window/Export.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Window/Mouse.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Vector2.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Export.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Angle.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Angle.inl \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/src/SFML/Window/InputImpl.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Config.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Window/Keyboard.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Window/Export.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Window/Mouse.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Vector2.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Export.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Angle.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Angle.inl \
  /usr/include/c++/15/cassert \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
@@ -22,9 +22,9 @@ _deps/sfml-build/src/SFML/Window/CMakeFiles/sfml-window.dir/Keyboard.cpp.o: \
  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/cpu_defines.h \
  /usr/include/c++/15/pstl/pstl_config.h /usr/include/assert.h \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Vector2.inl \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/String.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Utf.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Vector2.inl \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/String.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Utf.hpp \
  /usr/include/c++/15/array /usr/include/c++/15/compare \
  /usr/include/c++/15/bits/version.h /usr/include/c++/15/initializer_list \
  /usr/include/c++/15/type_traits /usr/include/c++/15/bits/functexcept.h \
@@ -183,6 +183,6 @@ _deps/sfml-build/src/SFML/Window/CMakeFiles/sfml-window.dir/Keyboard.cpp.o: \
  /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Utf.inl \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/String.inl \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Utf.inl \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/String.inl \
  /usr/include/c++/15/iterator /usr/include/c++/15/bits/stream_iterator.h

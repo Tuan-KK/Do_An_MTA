@@ -1,11 +1,11 @@
 _deps/sfml-build/src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundFileReaderFlac.cpp.o: \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/src/SFML/Audio/SoundFileReaderFlac.cpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/src/SFML/Audio/SoundFileReaderFlac.cpp \
  /usr/include/stdc-predef.h \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/src/SFML/Audio/SoundFileReaderFlac.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Audio/SoundFileReader.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Audio/Export.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Config.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Audio/SoundChannel.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/src/SFML/Audio/SoundFileReaderFlac.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Audio/SoundFileReader.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Audio/Export.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Config.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Audio/SoundChannel.hpp \
  /usr/include/c++/15/optional /usr/include/c++/15/bits/version.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
@@ -151,9 +151,9 @@ _deps/sfml-build/src/SFML/Audio/CMakeFiles/sfml-audio.dir/SoundFileReaderFlac.cp
  /usr/include/c++/15/backward/auto_ptr.h \
  /usr/include/c++/15/pstl/glue_memory_defs.h \
  /usr/include/c++/15/pstl/execution_defs.h \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Err.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Export.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/InputStream.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Err.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Export.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/InputStream.hpp \
  /usr/include/c++/15/algorithm /usr/include/c++/15/bits/stl_algo.h \
  /usr/include/c++/15/bits/algorithmfwd.h \
  /usr/include/c++/15/bits/stl_heap.h \

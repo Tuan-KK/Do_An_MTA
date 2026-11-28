@@ -1,9 +1,9 @@
 _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/FileInputStream.cpp.o: \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/src/SFML/System/FileInputStream.cpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/src/SFML/System/FileInputStream.cpp \
  /usr/include/stdc-predef.h \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Exception.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Export.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Config.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Exception.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Export.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Config.hpp \
  /usr/include/c++/15/stdexcept /usr/include/c++/15/exception \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
@@ -132,8 +132,8 @@ _deps/sfml-build/src/SFML/System/CMakeFiles/sfml-system.dir/FileInputStream.cpp.
  /usr/include/c++/15/bits/memory_resource.h /usr/include/c++/15/cstddef \
  /usr/include/c++/15/bits/uses_allocator.h \
  /usr/include/c++/15/bits/uses_allocator_args.h /usr/include/c++/15/tuple \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/FileInputStream.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/InputStream.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/FileInputStream.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/InputStream.hpp \
  /usr/include/c++/15/optional \
  /usr/include/c++/15/bits/enable_special_members.h \
  /usr/include/c++/15/cstdint \

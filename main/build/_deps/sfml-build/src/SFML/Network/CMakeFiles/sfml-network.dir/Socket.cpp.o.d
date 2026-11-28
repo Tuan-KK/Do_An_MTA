@@ -1,11 +1,11 @@
 _deps/sfml-build/src/SFML/Network/CMakeFiles/sfml-network.dir/Socket.cpp.o: \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/src/SFML/Network/Socket.cpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/src/SFML/Network/Socket.cpp \
  /usr/include/stdc-predef.h \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Network/Socket.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Network/Export.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Config.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/Network/SocketHandle.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/src/SFML/Network/SocketImpl.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Network/Socket.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Network/Export.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Config.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/Network/SocketHandle.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/src/SFML/Network/SocketImpl.hpp \
  /usr/include/arpa/inet.h /usr/include/features.h \
  /usr/include/features-time64.h \
  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
@@ -85,8 +85,8 @@ _deps/sfml-build/src/SFML/Network/CMakeFiles/sfml-network.dir/Socket.cpp.o: \
  /usr/include/x86_64-linux-gnu/c++/15/bits/cpu_defines.h \
  /usr/include/c++/15/pstl/pstl_config.h \
  /usr/include/c++/15/bits/version.h /usr/include/c++/15/cstdint \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Err.hpp \
- /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/include/SFML/System/Export.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Err.hpp \
+ /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/include/SFML/System/Export.hpp \
  /usr/include/c++/15/iosfwd /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/c++/15/bits/stringfwd.h \
  /usr/include/c++/15/bits/memoryfwd.h /usr/include/c++/15/bits/postypes.h \

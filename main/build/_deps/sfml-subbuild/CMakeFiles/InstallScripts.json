@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/cmake_install.cmake"
+		"/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

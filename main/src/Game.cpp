@@ -2,6 +2,8 @@
 #include <algorithm>
 #include <cmath>
 
+float damageFlash{0.f};
+
 namespace {
 float length(sf::Vector2f v) {
     return std::sqrt(v.x * v.x + v.y * v.y);
@@ -65,6 +67,7 @@ void Game::processEvents() {
 }
 
 void Game::update(float dt) {
+    damageFlash = std::max(0.f, damageFlash - dt);
     elapsed += dt;
     shootCooldown = std::max(0.f, shootCooldown - dt);
 
@@ -180,9 +183,21 @@ void Game::handleCollisions() {
             if (e.canHitPlayer()) {
                 player.damage(e.damage());
                 e.markPlayerHit();
-                audio.damage();
-                particles.burst(player.position(), 12, 130.f, 3.f, .25f);
-            }
+
+                damageFlash = 0.18f;
+
+                sf::Vector2f knockback = normalize(player.position() - e.position());
+
+                particles.burst(
+                    player.position(),
+                    22,
+                    180.f,
+                    4.f,
+                    .35f
+    );
+
+    audio.damage();
+}
         }
     }
 }
@@ -234,37 +249,55 @@ void Game::drawBackground() {
 
 void Game::drawDigit(int d, sf::Vector2f p, float s, sf::Color c) {
     static const int map[10][7] = {
-        {1,1,1,1,1,1,0}, {0,1,1,0,0,0,0}, {1,1,0,1,1,0,1},
-        {1,1,1,1,0,0,1}, {0,1,1,0,0,1,1}, {1,0,1,1,0,1,1},
-        {1,0,1,1,1,1,1}, {1,1,1,0,0,0,0}, {1,1,1,1,1,1,1},
-        {1,1,1,1,0,1,1}
+        // a  b  c  d  e  f  g
+        {1, 1, 1, 1, 1, 1, 0}, // 0
+        {0, 1, 1, 0, 0, 0, 0}, // 1
+        {1, 1, 0, 1, 1, 0, 1}, // 2
+        {1, 1, 1, 1, 0, 0, 1}, // 3
+        {0, 1, 1, 0, 0, 1, 1}, // 4
+        {1, 0, 1, 1, 0, 1, 1}, // 5
+        {1, 0, 1, 1, 1, 1, 1}, // 6
+        {1, 1, 1, 0, 0, 0, 0}, // 7
+        {1, 1, 1, 1, 1, 1, 1}, // 8
+        {1, 1, 1, 1, 0, 1, 1}  // 9
     };
 
-    const float t = 4.f * s;
+    if (d < 0 || d > 9)
+        return;
+
     const float w = 20.f * s;
     const float h = 32.f * s;
+    const float t = 4.f * s;
 
-    const sf::Vector2f a[7] = {
-        {p.x, p.y}, {p.x+w, p.y}, {p.x, p.y+h/2.f},
-        {p.x+w, p.y+h/2.f}, {p.x, p.y+h}, {p.x+w, p.y+h},
-        {p.x, p.y+h/2.f}
+    // a, b, c, d, e, f, g
+    const sf::Vector2f pos[7] = {
+        {p.x + t,       p.y},
+        {p.x + w,       p.y + t},
+        {p.x + w,       p.y + h / 2.f},
+        {p.x + t,       p.y + h - t},
+        {p.x,           p.y + h / 2.f},
+        {p.x,           p.y + t},
+        {p.x + t,       p.y + h / 2.f - t / 2.f}
     };
 
     const sf::Vector2f size[7] = {
-        {w, t}, {t, h/2.f-t}, {w, t}, {t, h/2.f-t},
-        {w, t}, {t, h/2.f-t}, {w, t}
-    };
-
-    const sf::Vector2f pos[7] = {
-        a[0], a[1], a[2], a[3], a[4], a[5], {p.x, p.y+h/2.f-t/2.f}
+        {w - 2.f * t, t},          // a
+        {t, h / 2.f - t},          // b
+        {t, h / 2.f - t},          // c
+        {w - 2.f * t, t},          // d
+        {t, h / 2.f - t},          // e
+        {t, h / 2.f - t},          // f
+        {w - 2.f * t, t}           // g
     };
 
     for (int i = 0; i < 7; ++i) {
-        if (!map[d][i]) continue;
-        sf::RectangleShape r(size[i]);
-        r.setPosition(pos[i]);
-        r.setFillColor(c);
-        window.draw(r);
+        if (!map[d][i])
+            continue;
+
+        sf::RectangleShape segment(size[i]);
+        segment.setPosition(pos[i]);
+        segment.setFillColor(c);
+        window.draw(segment);
     }
 }
 
@@ -306,6 +339,19 @@ void Game::drawUI() {
 
     drawNumber(wave, {600.f, 9.f}, .6f, sf::Color(235, 235, 235));
     drawNumber(score, {1010.f, 9.f}, .6f, sf::Color(235, 235, 235));
+
+    if (damageFlash > 0.f) {
+        sf::RectangleShape flash({
+            static_cast<float>(size.x),
+            static_cast<float>(size.y)
+        });
+
+        float alpha = (damageFlash / 0.18f) * 90.f;
+        flash.setFillColor(
+            sf::Color(255, 40, 40, static_cast<std::uint8_t>(alpha))
+        );
+        window.draw(flash);
+    }
 
     if (gameOver) {
         sf::RectangleShape overlay({

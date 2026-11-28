@@ -1,4 +1,4 @@
-# Install script for directory: /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-src/src/SFML/Network
+# Install script for directory: /home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-src/src/SFML/Network
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -43,12 +43,12 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "devel" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-build/lib/libsfml-network-s.a")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib" TYPE STATIC_LIBRARY FILES "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-build/lib/libsfml-network-s.a")
 endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
 if(CMAKE_INSTALL_LOCAL_ONLY)
-  file(WRITE "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-build/src/SFML/Network/install_local_manifest.txt"
+  file(WRITE "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-build/src/SFML/Network/install_local_manifest.txt"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

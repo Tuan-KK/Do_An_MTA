@@ -1,14 +1,14 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/cmake_install.cmake",
-		"/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-build/cmake_install.cmake",
-		"/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-build/src/SFML/cmake_install.cmake",
-		"/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-build/src/SFML/System/cmake_install.cmake",
-		"/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-build/src/SFML/Window/cmake_install.cmake",
-		"/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-build/src/SFML/Network/cmake_install.cmake",
-		"/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-build/src/SFML/Graphics/cmake_install.cmake",
-		"/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-build/src/SFML/Audio/cmake_install.cmake"
+		"/home/naturalg/afile/Do_An_MTA/main/build/cmake_install.cmake",
+		"/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-build/cmake_install.cmake",
+		"/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-build/src/SFML/cmake_install.cmake",
+		"/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-build/src/SFML/System/cmake_install.cmake",
+		"/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-build/src/SFML/Window/cmake_install.cmake",
+		"/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-build/src/SFML/Network/cmake_install.cmake",
+		"/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-build/src/SFML/Graphics/cmake_install.cmake",
+		"/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-build/src/SFML/Audio/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

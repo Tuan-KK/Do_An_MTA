@@ -30,6 +30,8 @@ events:
       - "/usr/games/"
       - "/usr/local/games/"
       - "/snap/bin/"
+      - "/home/naturalg/.config/Code/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/snap/code/280/usr/share/code/bin/copilot-shim/"
     searched_directories:
       - "/home/naturalg/.local/bin/uname"
       - "/usr/local/sbin/uname"
@@ -49,6 +51,8 @@ events:
         - "/usr/local/games"
         - "/snap/bin"
         - "/snap/bin"
+        - "/home/naturalg/.config/Code/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/snap/code/280/usr/share/code/bin/copilot-shim"
   -
     kind: "message-v1"
     backtrace:

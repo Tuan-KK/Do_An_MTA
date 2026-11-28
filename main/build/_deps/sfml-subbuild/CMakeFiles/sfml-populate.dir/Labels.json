@@ -2,37 +2,37 @@
 	"sources" : 
 	[
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate"
 		},
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate.rule"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate.rule"
 		},
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete.rule"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate-complete.rule"
 		},
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build.rule"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-build.rule"
 		},
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure.rule"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-configure.rule"
 		},
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download.rule"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-download.rule"
 		},
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install.rule"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-install.rule"
 		},
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir.rule"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-mkdir.rule"
 		},
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch.rule"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-patch.rule"
 		},
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test.rule"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-test.rule"
 		},
 		{
-			"file" : "/home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update.rule"
+			"file" : "/home/naturalg/afile/Do_An_MTA/main/build/_deps/sfml-subbuild/sfml-populate-prefix/src/sfml-populate-stamp/sfml-populate-update.rule"
 		}
 	],
 	"target" : 

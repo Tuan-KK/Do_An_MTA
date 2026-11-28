@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE
+CMAKE_SOURCE_DIR = /home/naturalg/afile/Do_An_MTA/main
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build
+CMAKE_BINARY_DIR = /home/naturalg/afile/Do_An_MTA/main/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,9 +132,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/CMakeFiles /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/naturalg/afile/Do_An_MTA/main/build/CMakeFiles /home/naturalg/afile/Do_An_MTA/main/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/naturalg/afile/VOIDLINE_SFML3/VOIDLINE/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/naturalg/afile/Do_An_MTA/main/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -162,17 +162,17 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named Voidline
+# Target rules for targets named main
 
 # Build rule for target.
-Voidline: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 Voidline
-.PHONY : Voidline
+main: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 main
+.PHONY : main
 
 # fast build rule for target.
-Voidline/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/build
-.PHONY : Voidline/fast
+main/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/build
+.PHONY : main/fast
 
 #=============================================================================
 # Target rules for targets named sfml-system
@@ -244,7 +244,7 @@ src/Audio.o: src/Audio.cpp.o
 
 # target to build an object file
 src/Audio.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Audio.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Audio.cpp.o
 .PHONY : src/Audio.cpp.o
 
 src/Audio.i: src/Audio.cpp.i
@@ -252,7 +252,7 @@ src/Audio.i: src/Audio.cpp.i
 
 # target to preprocess a source file
 src/Audio.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Audio.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Audio.cpp.i
 .PHONY : src/Audio.cpp.i
 
 src/Audio.s: src/Audio.cpp.s
@@ -260,7 +260,7 @@ src/Audio.s: src/Audio.cpp.s
 
 # target to generate assembly for a file
 src/Audio.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Audio.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Audio.cpp.s
 .PHONY : src/Audio.cpp.s
 
 src/Bullet.o: src/Bullet.cpp.o
@@ -268,7 +268,7 @@ src/Bullet.o: src/Bullet.cpp.o
 
 # target to build an object file
 src/Bullet.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Bullet.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Bullet.cpp.o
 .PHONY : src/Bullet.cpp.o
 
 src/Bullet.i: src/Bullet.cpp.i
@@ -276,7 +276,7 @@ src/Bullet.i: src/Bullet.cpp.i
 
 # target to preprocess a source file
 src/Bullet.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Bullet.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Bullet.cpp.i
 .PHONY : src/Bullet.cpp.i
 
 src/Bullet.s: src/Bullet.cpp.s
@@ -284,7 +284,7 @@ src/Bullet.s: src/Bullet.cpp.s
 
 # target to generate assembly for a file
 src/Bullet.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Bullet.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Bullet.cpp.s
 .PHONY : src/Bullet.cpp.s
 
 src/Enemy.o: src/Enemy.cpp.o
@@ -292,7 +292,7 @@ src/Enemy.o: src/Enemy.cpp.o
 
 # target to build an object file
 src/Enemy.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Enemy.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Enemy.cpp.o
 .PHONY : src/Enemy.cpp.o
 
 src/Enemy.i: src/Enemy.cpp.i
@@ -300,7 +300,7 @@ src/Enemy.i: src/Enemy.cpp.i
 
 # target to preprocess a source file
 src/Enemy.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Enemy.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Enemy.cpp.i
 .PHONY : src/Enemy.cpp.i
 
 src/Enemy.s: src/Enemy.cpp.s
@@ -308,7 +308,7 @@ src/Enemy.s: src/Enemy.cpp.s
 
 # target to generate assembly for a file
 src/Enemy.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Enemy.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Enemy.cpp.s
 .PHONY : src/Enemy.cpp.s
 
 src/Game.o: src/Game.cpp.o
@@ -316,7 +316,7 @@ src/Game.o: src/Game.cpp.o
 
 # target to build an object file
 src/Game.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Game.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Game.cpp.o
 .PHONY : src/Game.cpp.o
 
 src/Game.i: src/Game.cpp.i
@@ -324,7 +324,7 @@ src/Game.i: src/Game.cpp.i
 
 # target to preprocess a source file
 src/Game.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Game.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Game.cpp.i
 .PHONY : src/Game.cpp.i
 
 src/Game.s: src/Game.cpp.s
@@ -332,7 +332,7 @@ src/Game.s: src/Game.cpp.s
 
 # target to generate assembly for a file
 src/Game.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Game.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Game.cpp.s
 .PHONY : src/Game.cpp.s
 
 src/Particle.o: src/Particle.cpp.o
@@ -340,7 +340,7 @@ src/Particle.o: src/Particle.cpp.o
 
 # target to build an object file
 src/Particle.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Particle.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Particle.cpp.o
 .PHONY : src/Particle.cpp.o
 
 src/Particle.i: src/Particle.cpp.i
@@ -348,7 +348,7 @@ src/Particle.i: src/Particle.cpp.i
 
 # target to preprocess a source file
 src/Particle.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Particle.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Particle.cpp.i
 .PHONY : src/Particle.cpp.i
 
 src/Particle.s: src/Particle.cpp.s
@@ -356,7 +356,7 @@ src/Particle.s: src/Particle.cpp.s
 
 # target to generate assembly for a file
 src/Particle.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Particle.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Particle.cpp.s
 .PHONY : src/Particle.cpp.s
 
 src/Player.o: src/Player.cpp.o
@@ -364,7 +364,7 @@ src/Player.o: src/Player.cpp.o
 
 # target to build an object file
 src/Player.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Player.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Player.cpp.o
 .PHONY : src/Player.cpp.o
 
 src/Player.i: src/Player.cpp.i
@@ -372,7 +372,7 @@ src/Player.i: src/Player.cpp.i
 
 # target to preprocess a source file
 src/Player.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Player.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Player.cpp.i
 .PHONY : src/Player.cpp.i
 
 src/Player.s: src/Player.cpp.s
@@ -380,7 +380,7 @@ src/Player.s: src/Player.cpp.s
 
 # target to generate assembly for a file
 src/Player.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/Player.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/Player.cpp.s
 .PHONY : src/Player.cpp.s
 
 src/main.o: src/main.cpp.o
@@ -388,7 +388,7 @@ src/main.o: src/main.cpp.o
 
 # target to build an object file
 src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/main.cpp.o
 .PHONY : src/main.cpp.o
 
 src/main.i: src/main.cpp.i
@@ -396,7 +396,7 @@ src/main.i: src/main.cpp.i
 
 # target to preprocess a source file
 src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/main.cpp.i
 .PHONY : src/main.cpp.i
 
 src/main.s: src/main.cpp.s
@@ -404,7 +404,7 @@ src/main.s: src/main.cpp.s
 
 # target to generate assembly for a file
 src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Voidline.dir/build.make CMakeFiles/Voidline.dir/src/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/main.dir/build.make CMakeFiles/main.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
 # Help Target
@@ -419,7 +419,7 @@ help:
 	@echo "... install/strip"
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
-	@echo "... Voidline"
+	@echo "... main"
 	@echo "... sfml-audio"
 	@echo "... sfml-graphics"
 	@echo "... sfml-network"
